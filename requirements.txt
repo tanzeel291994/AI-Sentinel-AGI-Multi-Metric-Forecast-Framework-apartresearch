@@ -1,0 +1,9 @@
+
+streamlit
+pandas
+numpy
+plotly
+torch
+chronos-forecasting
+nbformat>=4.2.0
+scikit-learn
